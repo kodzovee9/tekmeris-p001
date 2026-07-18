@@ -1,0 +1,16 @@
+{
+  "title": "From Supply and Use Tables to Reproducible Social Accounting Matrices: A Transparent Construction and Audit Framework",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "license": "cc-by-4.0",
+  "creators": [{"name": "Abalo, Kodzovi",
+                "affiliation": "World Bank",
+                "orcid": "0000-0002-7567-2181"}],
+  "keywords": ["social accounting matrix", "supply and use tables",
+               "national accounts", "reproducibility", "South Africa",
+               "Kenya", "Netherlands"],
+  "related_identifiers": [{"identifier": "10.5281/zenodo.21419195",
+                           "relation": "isSupplementedBy",
+                           "resource_type": "software"}],
+  "description": "Working paper. SAM construction can move from an opaque artisanal exercise to an auditable, executable statistical-production process: a construction and audit framework with registered sources, machine-readable classification and formulas, logged balancing, and accounting identities as executable checks, applied across three publication regimes - a cell-level reconstruction and audit of the published 2019 South African SAM, a macro-controls audit of the IFPRI 2019 Kenya SAM, and benchmark-free generation and balancing of a Dutch macro SAM from the Eurostat API. Replication package: https://github.com/kodzovee9/tekmeris"
+}
