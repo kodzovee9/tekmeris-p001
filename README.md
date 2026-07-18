@@ -1,5 +1,7 @@
 # From Supply and Use Tables to Reproducible Social Accounting Matrices
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21426101.svg)](https://doi.org/10.5281/zenodo.21426101)
+
 **A Transparent Construction and Audit Framework — Evidence from three
 publication regimes: South Africa, Kenya, and the Netherlands**
 
