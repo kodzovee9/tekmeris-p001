@@ -3,14 +3,28 @@
   "upload_type": "publication",
   "publication_type": "workingpaper",
   "license": "cc-by-4.0",
-  "creators": [{"name": "Abalo, Kodzovi",
-                "affiliation": "World Bank",
-                "orcid": "0000-0002-7567-2181"}],
-  "keywords": ["social accounting matrix", "supply and use tables",
-               "national accounts", "reproducibility", "South Africa",
-               "Kenya", "Netherlands"],
-  "related_identifiers": [{"identifier": "10.5281/zenodo.21419195",
-                           "relation": "isSupplementedBy",
-                           "resource_type": "software"}],
-  "description": "Working paper. SAM construction can move from an opaque artisanal exercise to an auditable, executable statistical-production process: a construction and audit framework with registered sources, machine-readable classification and formulas, logged balancing, and accounting identities as executable checks, applied across three publication regimes - a cell-level reconstruction and audit of the published 2019 South African SAM, a macro-controls audit of the IFPRI 2019 Kenya SAM, and benchmark-free generation and balancing of a Dutch macro SAM from the Eurostat API. Replication package: https://github.com/kodzovee9/tekmeris"
+  "creators": [
+    {
+      "name": "Abalo, Kodzovi",
+      "affiliation": "World Bank",
+      "orcid": "0000-0002-7567-2181"
+    }
+  ],
+  "keywords": [
+    "social accounting matrix",
+    "supply and use tables",
+    "national accounts",
+    "reproducibility",
+    "South Africa",
+    "Kenya",
+    "Netherlands"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21419195",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "description": "Working paper. SAM construction can move from an opaque artisanal exercise to an auditable, executable statistical-production process: a construction and audit framework with registered sources, machine-readable classification and formulas, logged balancing, and accounting identities as executable checks, applied across three publication regimes - a cell-level reconstruction and audit of the published 2019 South African SAM, a macro-controls audit of the IFPRI 2019 Kenya SAM, and benchmark-free generation and balancing of a Dutch macro SAM from the Eurostat API. The reconstruction is corroborated against an independently constructed 2019 South African SAM published by the European Commission's Joint Research Centre, with which it agrees to within 0.8 per cent on every macro aggregate both report. Replication package: https://github.com/kodzovee9/tekmeris"
 }
